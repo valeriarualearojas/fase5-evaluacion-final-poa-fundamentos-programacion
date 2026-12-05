@@ -8,10 +8,10 @@ Desarrollo del Problema 1 - Evaluación del nivel de compromiso de sesiones, cor
 - **Universidad:** Universidad Nacional Abierta y a Distancia (UNAD).
 - **Programa:** Ingeniería de Sistemas.
 - **Curso:** Fundamentos de Programación.
-- **Código del curso:** 213022.
+- **Código del curso:** 213022A_2204.
 - **Actividad:** Fase 5 – Evaluación Final POA.
 - **Estudiante:** Valeria Ruales Rojas.
-- **Grupo:** 213022A_2204.
+- **Grupo:** 213022_580.
 
 ## Problema seleccionado
 
